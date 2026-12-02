@@ -46,7 +46,7 @@ Brinquedo Radical: Permitida a entrada nos brinquedos radicais!
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com
+  git clone https://github.com
    ```
 2. Acesse a pasta e compile o arquivo:
    ```bash
