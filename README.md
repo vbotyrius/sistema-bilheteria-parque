@@ -44,15 +44,6 @@ Brinquedo Radical: Permitida a entrada nos brinquedos radicais!
 
 ## 🚀 Como Executar
 
-1. Clone este repositório:
-   ```bash
-  git clone https://github.com
-   ```
-2. Acesse a pasta e compile o arquivo:
-   ```bash
-   javac SistemaBilheteriaParque.java
-   ```
-3. Execute o programa:
-   ```bash
-   java SistemaBilheteriaParque
-   ```
+1. Baixe ou clone este projeto no seu computador (`https://github.com`).
+2. Abra o terminal na pasta do projeto e compile o arquivo: `javac SistemaBilheteriaParque.java`
+3. Execute o programa: `java SistemaBilheteriaParque`
