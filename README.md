@@ -28,10 +28,10 @@ A partir de um ingresso base de **R\$ 100,00**, o sistema processa os dados do v
 ======= EXTRATO DA VENDA =======
 Visitante: Maria Oliveira
 Categoria do Desconto: Estudante
-Valor do Desconto: R\$ 35.00
-Valor dos Acréscimos: R\$ 0.00
-Valor da Promoção Especial: R\$ 4.55
-Valor Final do Ingresso: R\$ 60.45
+Valor do Desconto: R$ 35.00
+Valor dos Acréscimos: R$ 0.00
+Valor da Promoção Especial: R$ 4.55
+Valor Final do Ingresso: R$ 60.45
 Brinquedo Radical: Permitida a entrada nos brinquedos radicais!
 =================================
 ```
